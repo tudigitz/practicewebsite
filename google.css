@@ -1,0 +1,36 @@
+img{
+  width: 600px;  
+  display:block;
+  margin: auto;
+}
+button{
+  font-size: 20px;
+  padding: 10px;
+  border:none;
+  border-radius: 5px;
+  margin: 20px;
+}
+button:hover{
+  color:rgb(255, 255, 255);
+  background-color:rgb(126, 148, 247);
+}
+.mysearch-btns{
+  text-align: center;
+  cursor:pointer;
+}
+input{
+  background-color:#ffffff;
+  border:3px solid;
+  margin:auto;
+  display: block;
+  width:60%;
+  padding: 15px;
+  border-color:rgb(240, 252, 252);
+  border-radius:20px;
+  font-size: 15px;
+  text-align: center;
+
+}
+input:hover{
+  background:rgb(247, 244, 244);
+}
